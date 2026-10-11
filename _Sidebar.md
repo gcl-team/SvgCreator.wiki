@@ -8,7 +8,7 @@
 - [Curve Fitting](Curve-Fitting)
 - [Shape Recognition](Shape-Recognition)
 - [SVG Output](SVG-Output)
-- [Stamp Style](Stamp-Style)
+- [Stamp and Postmark Styles](Stamp-Style)
 
 **Cross-cutting**
 - [Native AOT](Native-AOT)

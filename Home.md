@@ -24,7 +24,7 @@ flowchart LR
 | Fit curves | [Curve Fitting](Curve-Fitting) | `Fitting/` |
 | Recognize circles and ellipses | [Shape Recognition](Shape-Recognition) | `Fitting/EllipseFitter.cs` |
 | Write SVG | [SVG Output](SVG-Output) | `Svg/SvgWriter.cs` |
-| Optional stamp look | [Stamp Style](Stamp-Style) | `SvgWriter.WriteStampFilter` |
+| Optional stamp / postmark look | [Stamp and Postmark Styles](Stamp-Style) | `SvgWriter.WriteStampFilter`, `SvgWriter.Postmark.cs` |
 
 Cross-cutting topics:
 
