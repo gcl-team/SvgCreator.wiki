@@ -6,6 +6,7 @@
 - [Connected Components](Connected-Components)
 - [Contour Tracing](Contour-Tracing)
 - [Curve Fitting](Curve-Fitting)
+- [Shape Recognition](Shape-Recognition)
 - [SVG Output](SVG-Output)
 
 **Cross-cutting**
