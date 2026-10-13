@@ -9,6 +9,7 @@
 - [Shape Recognition](Shape-Recognition)
 - [SVG Output](SVG-Output)
 - [Stamp and Postmark Styles](Stamp-Style)
+- [Postage Stamp](Postage-Stamp)
 
 **Cross-cutting**
 - [Native AOT](Native-AOT)
