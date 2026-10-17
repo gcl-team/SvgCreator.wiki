@@ -27,6 +27,7 @@ flowchart LR
 | Optional stamp / postmark look | [Stamp and Postmark Styles](Stamp-Style) | `Svg/SvgStyle.cs`, `Svg/StampFilter.cs`, `Svg/PostmarkCancellation.cs` |
 | Postage stamp (separate generator) | [Postage Stamp](Postage-Stamp) | `PostageStampGenerator.cs`, `Svg/PostageStampWriter.cs` |
 | Airmail envelope (separate generator) | [Envelope](Envelope) | `EnvelopeGenerator.cs`, `Svg/EnvelopeWriter.cs` |
+| Envelope + stamp + postmark, composed | [Mail Piece](Mail-Piece) | `MailPieceGenerator.cs`, `Composition/MailPieceComposer.cs` |
 
 Cross-cutting topics:
 

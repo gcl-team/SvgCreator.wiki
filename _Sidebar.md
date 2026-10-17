@@ -11,6 +11,7 @@
 - [Stamp and Postmark Styles](Stamp-Style)
 - [Postage Stamp](Postage-Stamp)
 - [Envelope](Envelope)
+- [Mail Piece](Mail-Piece)
 
 **Cross-cutting**
 - [Native AOT](Native-AOT)
